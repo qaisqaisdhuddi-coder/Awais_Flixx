@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineWave - Movies & Videos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#">CINE<span>WAVE</span></a>
+  <nav><a href="#">Home</a><a href="#videos">Videos</a><a href="#categories">Categories</a></nav>
+  <input id="search" type="search" placeholder="Search videos...">
+</header>
+
+<section class="hero">
+  <div>
+    <p class="tag">FEATURED</p>
+    <h1>Watch. Discover. Enjoy.</h1>
+    <p>Your professional home for movie clips, trailers and original video content.</p>
+    <a class="btn" href="#videos">Browse Videos</a>
+  </div>
+</section>
+
+<main>
+  <section id="categories">
+    <h2>Categories</h2>
+    <div class="chips">
+      <button onclick="filterVideos('all')">All</button>
+      <button onclick="filterVideos('Action')">Action</button>
+      <button onclick="filterVideos('Drama')">Drama</button>
+      <button onclick="filterVideos('Comedy')">Comedy</button>
+      <button onclick="filterVideos('Original')">Original</button>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="section-head"><h2>Latest Videos</h2><span id="count"></span></div>
+    <div id="videoGrid" class="grid"></div>
+  </section>
+</main>
+
+<div id="playerModal" class="modal">
+  <div class="player-box">
+    <button class="close" onclick="closePlayer()">×</button>
+    <video id="player" controls></video>
+    <h2 id="playerTitle"></h2>
+  </div>
+</div>
+
+<footer><b>CINE<span>WAVE</span></b><p>Only upload content you own or have permission to publish.</p><small>© 2026 CineWave</small></footer>
+<script src="script.js"></script>
+</body>
+</html>
