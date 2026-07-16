@@ -7,7 +7,7 @@ const videos = [
   }
 ];
 
-const container = document.getElementById("video-container");
+const container = document.getElementById("videoGrid");
 
 if (container) {
   videos.forEach(video => {
